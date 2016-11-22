@@ -1,6 +1,6 @@
 Portfolio 2: 
 
-scripts
+
 simplewords.sc = a script that produces a list of words
 
 book1-words.txt, book2-words.txt, book3-words.txt, book4-words.txt
