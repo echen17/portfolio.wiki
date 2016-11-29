@@ -5,11 +5,11 @@ simplewords.sc = a script that produces a string of words of a text, or tokens
 
 * book1-words.txt, book2-words.txt, book3-words.txt, book4-words.txt
 
-stemmer1.sc = used an italian snowball stemmer that essentially stripped each word of its suffix, resulting in a string of stemmed words
+stemmer1.sc = a script that uses an italian snowball stemmer, essentially stripping each word of its suffix, resulting in a string of stemmed words
 
 * book1-stemmed.txt, book2-stemmed.txt, book3-stemmed.txt, book4-stemmed.txt
 
-stem2.sc = a script that can align two prepared versions of a text 
+stem2.sc = a script that can be used to align two prepared versions of a text 
 
 1. book1-words.txt and book1-stemmed.txt => book1-words-aligned.txt and book1-stemmed-aligned.txt
 2. book2-words.txt and book2-stemmed.txt => book2-words-aligned.txt and book2-stemmed-aligned.txt
