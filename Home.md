@@ -11,7 +11,7 @@ stemmer1.sc = used an italian snowball stemmer that essentially stripped each wo
 
 stem2.sc = a script that can align two prepared versions of a text 
 
-* I aligned: 
+I aligned: 
 1. book1-words.txt and book1-stemmed.txt => book1-words-aligned.txt and book1-stemmed-aligned.txt
 2. book2-words.txt and book2-stemmed.txt => book2-words-aligned.txt and book2-stemmed-aligned.txt
 3. book3-words.txt and book3-stemmed.txt => book3-words-aligned.txt and book3-stemmed-aligned.txt
