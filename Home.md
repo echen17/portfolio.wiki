@@ -1,15 +1,21 @@
 Portfolio 2: 
 
 
-simplewords.sc = a script that produces a list of words
+simplewords.sc = a script that produces a string of words of a text, or tokens
 
-book1-words.txt, book2-words.txt, book3-words.txt, book4-words.txt
+* book1-words.txt, book2-words.txt, book3-words.txt, book4-words.txt
 
-stemmer1.sc = used a italian snowball stemmer that stripped each word of its suffix, essentially resulting in a list of words that combine words in the raw text with the same meaning
+stemmer1.sc = used a italian snowball stemmer that essentially stripped each word of its suffix, resulting in a string of stemmed words
 
-book1-stemmed.txt, book2-stemmed.txt, book3-stemmed.txt, book4-stemmed.txt
+* book1-stemmed.txt, book2-stemmed.txt, book3-stemmed.txt, book4-stemmed.txt
 
+stem2.sc = a script that can align two prepared versions of a text 
 
+* I aligned, 
+book1-words.txt and book1-stemmed.txt => book1-words-aligned.txt and book1-stemmed-aligned.txt
+book2-words.txt and book2-stemmed.txt => book2-words-aligned.txt and book2-stemmed-aligned.txt
+book3-words.txt and book3-stemmed.txt => book3-words-aligned.txt and book3-stemmed-aligned.txt
+book4-words.txt and book4-stemmed.txt => book4-words-aligned.txt and book4-stemmed-aligned.txt
 
 Goals for Palladio's Four Books of Architecture:
 
