@@ -1,3 +1,6 @@
+10/5 edits: filter4.sc broke the texts into sentences based on periods and question marks, and then filter3.sc filtered out miscellaneous non alphabetic/numeral characters, book1-stemmed1.txt, book2-stemmed2.txt, book3-stemmed3.txt, and book4-stemmed4.txt are the filtered/stemmed text using stemmer1.sc 
+
+
 Portfolio 2: 
 
 
