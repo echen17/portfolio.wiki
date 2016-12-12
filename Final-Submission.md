@@ -3,7 +3,7 @@
 
 For this project, I used Palladio's _Four Books of Architecture_ in Italian. I got my text from archive.org. https://archive.org/stream/iquattrolibridel01pall/iquattrolibridel01pall_djvu.txt
 
-#Preparation of text
+##Preparation of text
 
 The text was then split into the four books, resulting in four texts: book1.txt, book2.txt, book3.txt, book4.text. These texts can be found in my github repository in the folder: palladio-raw-ocr.
 
@@ -24,43 +24,43 @@ I first thought that I should filter as much of the junk text as I could because
 ###Filtering out most of the non-alphanumeric characters using filter3.sc
 * used the mkString and replaceAll commands to filter out a class of non-alphanumeric characters of my choice that included ~^*%//[//]|<>)(=_-
 
-#Embedded word vector
+##Embedded word vector
 
 I decided that an embedded word vector analysis would be the best way to go about trying to gather data to answer the question that I wanted to answer since embedded word vectors would express mathematically in terms of what words were semantically related to each other. But this to be done, I would need my text to be stemmed.
 
-##Preparing the text for stemming
+###Preparing the text for stemming
 With my filtered text, I was able to run it through my script that utilizes an Italian snowball stemmer that stems the text into a list of stemmed words. This script is called stemmer1.sc in my github repository. Because this script was written for an earlier portfolio review, I also needed to create a string from the list of stemmed words, so I also created a script using the mkString command. This script is called mkString.sc in my repository. 
 
-##Embedded word vector analysis data
+###Embedded word vector analysis data
 
-I first chose the term "colonn" to analysis: 
-lat 0.3225810166891033
-portic 0.24967521903598472
-ftucc 0.24227570030207915  (stucco)
-hau 0.21571754893349485
-ornat 0.21012388006137686 (ornato=adorned)
-copert 0.2072043583962252 (coperti=covered)
-fod 0.2064249724221028
-cortil 0.2053062949045157
-honor 0.20344668125277565
-hor 0.19837092887219457
-term: String = colonn (colonne=columns)
+I first chose the term "colonn" to analysis:  
+lat 0.3225810166891033  
+poetic 0.24967521903598472  
+ftucc 0.24227570030207915  (stucco)  
+hau 0.21571754893349485  
+ornat 0.21012388006137686 (ornato=adorned)  
+copert 0.2072043583962252 (coperti=covered)  
+fod 0.2064249724221028  
+cortile 0.2053062949045157  
+honor 0.20344668125277565  
+hor 0.19837092887219457  
+term: String = colonn (colonne=columns)  
 
 One of the main reasons why I chose this term was that I wanted to get a better understanding of what the embedded word vector was going to tell me. So with "colonn", it wasn't surprising I got words such as "ftucc", which most likely should read "stucc" as the OCR probably thought the "s" was "f" and since this problem was consistent, there wasn't really any problem of the mistake in character recognition for the purpose of this project. These results were not surprising because it is logical for columns to be associated with words such as stucco, portico, and adornment. 
 
 For my next word, I chose 
 
-lumac 0.29110137191383156 (lumaca=snail)
-pot 0.279351565593644	(past particle of potere=to be able, can, be allowed)
-dur 0.2751901080477013	(duro/a= hard, tough)
-rof 0.2468513346457328	
-gli 0.24498663059273804
-tal 0.2381310295489874
-fit 0.22894442409151938
-intorn 0.22571745858292053
-tir 0.22121326981705397
-principal 0.21856090267749495
-term: String = farann (faranno=will)
+lumac 0.29110137191383156 (lumaca=snail)  
+pot 0.279351565593644	(past particle of potere=to be able, can, be allowed)  
+dur 0.2751901080477013	(duro/a= hard, tough)  
+rof 0.2468513346457328	   
+gli 0.24498663059273804     
+tal 0.2381310295489874    
+fit 0.22894442409151938    
+intorn 0.22571745858292053    
+tir 0.22121326981705397   
+principal 0.21856090267749495   
+term: String = farann (faranno=will)    
 
 
 
@@ -75,7 +75,6 @@ cio 0.22761866596706162
 ta 0.22006533904585698
 buon 0.21462981077679968
 term: String = prim
-
 
 
 
