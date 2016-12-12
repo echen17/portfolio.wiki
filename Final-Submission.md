@@ -5,7 +5,7 @@ For this project, I used Palladio's _Four Books of Architecture_ in Italian. I g
 
 ##Preparation of text
 
-The text was then split into the four books, resulting in four texts: book1.txt, book2.txt, book3.txt, book4.text. These texts can be found in my github repository in the folder: palladio-raw-ocr.
+The text was split into the four books, resulting in four texts: book1.txt, book2.txt, book3.txt, book4.text. These texts can be found in my github repository in the folder: palladio-raw-ocr.
 
 ##Problems with optical character recognition (OCR)
 * junk text that may have been the result of trying to recognize images as text 
@@ -26,12 +26,14 @@ I first thought that I should filter as much of the junk text as I could because
 
 ##Embedded word vector
 
-I decided that an embedded word vector analysis would be the best way to go about trying to gather data to answer the question that I wanted to answer since embedded word vectors would express mathematically in terms of what words were semantically related to each other. But this to be done, I would need my text to be stemmed.
+I decided that an embedded word vector analysis would be the best way to go about trying to gather data to answer the question that I wanted to answer since embedded word vectors would express mathematically in terms of what words were semantically related to each other. But this to be done, I would need my text to be stemmed.   
 
 ###Preparing the text for stemming
-With my filtered text, I was able to run it through my script that utilizes an Italian snowball stemmer that stems the text into a list of stemmed words. This script is called stemmer1.sc in my github repository. Because this script was written for an earlier portfolio review, I also needed to create a string from the list of stemmed words, so I also created a script using the mkString command. This script is called mkString.sc in my repository. 
+With my filtered text, I was able to run it through my script that utilizes an Italian snowball stemmer that stems the text into a list of stemmed words. This script is called stemmer1.sc in my github repository. Because this script was written for an earlier portfolio review, I also needed to create a string from the list of stemmed words, so I also created a script using the mkString command. This script is called mkString.sc in my repository. The texts that I used for my embedded word vector analysis are called book1-1line.txt, book2-1line.text, book3-1line.text, book4-1line.text.
 
-###Embedded word vector analysis data
+###Embedded word vector analysis data   
+
+How I went about choosing the words I analyzed was a simple process of using my script zipf.sc, which allowed me to note which words were used the most in the text. From there, I looked for the non definite articles (i.e. il, la, gli, lo, etc.) and used them for analysis. 
 
 I first chose the term "colonn" to analysis:  
 lat 0.3225810166891033  
@@ -62,7 +64,7 @@ tir 0.22121326981705397 (tirare=to pull)
 principal 0.21856090267749495   
 term: String = farann (faranno=will)    
 
-The stemmed word "farann" means will. The results were a bit surprising. I could make assumptions about how will could be related to a staircase, in which it takes will to climb a staircase, but there seems to be missing context. I could understand how will and tough relate, in which will takes courage and that can be a difficult thing to do.  
+The stemmed word "farann" means will. The results were a bit surprising. I could make assumptions about how will could be related to a staircase, in which it takes will to climb a staircase, but there seems to be missing context between the two words. But I could understand how will and tough relate, in which will tends to correlate with how strong one is. 
 
 The next word I chose was prim: 
 
@@ -80,9 +82,12 @@ term: String = prim
 
 The word primo means first. The results were not surprising as the last word, as it seems to describe what the first things one has to consider in terms of architecture.   
 
-#Conclusions 
+##Conclusions 
 
-I can conclude that from the data that I managed to retrieve from using the spark notebook that the first book in Palladio's _Four Books of Architecture_ was more of an introduction of architecture itself. He seems to utilize basic architectural terminology that most could understand, which leads me to think that his intended audience may have included non architects, such as patrons of architecture who could afford to commission a building. 
+I can conclude that from the data that I managed to retrieve from using the spark notebook that the first book in Palladio's _Four Books of Architecture_ was more of an introduction of architecture itself. He seems to utilize basic architectural terminology that most could understand, which leads me to think that his intended audience may have included non architects, such as patrons of architecture who could afford to commission a building.  
+
+##Next Steps
+
 
 
 
