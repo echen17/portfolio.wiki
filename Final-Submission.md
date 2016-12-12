@@ -28,7 +28,7 @@ I first thought that I should filter as much of the junk text as I could before 
 
 The filtered text can be found in my github repository: book1.1.txt, book2.1.txt, book3.1.txt, and book4.1.txt.    
 
-##Embedded word vector    
+##Embedded word vector analysis   
 
 I decided that an embedded word vector analysis would be the best way to go about trying to gather data to answer the question that I wanted to answer since embedded word vectors would express mathematically in terms of what words were semantically related to each other. But this to be done, I would need my text to be stemmed.    
 
