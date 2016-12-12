@@ -32,7 +32,7 @@ The filtered text can be found in my github repository: book1.1.txt, book2.1.txt
 
 I decided that an embedded word vector analysis would be the best way to go about trying to gather data to answer the question that I wanted to answer since embedded word vectors would express mathematically in terms of what words were semantically related to each other. But this to be done, I would need my text to be stemmed.    
 
-###Preparing the text for stemming    
+###Preparing the text for embedded word vector analysis   
 With my filtered text, I was able to run it through my script that utilizes an Italian snowball stemmer that stems the text into a list of stemmed words. This script is called stemmer1.sc in my github repository. Because this script was written for an earlier portfolio review, I also needed to make a string from the list of stemmed words, so I also created a script using the mkString command in order to begin an embedded word vector analysis. This was because the words needed to be connected for the analysis to tell me which words were semantically related. The script that I used to do so is called mkString.sc in my repository.       
 
 ###Embedded word vector analysis data   
