@@ -64,17 +64,17 @@ term: String = farann (faranno=will)
 
 
 
-Data: difegn 0.3404617592542335 (disegna=design)
-cornic 0.2565357441330426 (cornice= frame)
-coron 0.24841882662289902 (corona= crown)
-color 0.23772903876701154 (colore=color)
-veron 0.23629212711185033 (Verona)
-legnam 0.23518246259142744 (legname=timber)
-ci 0.23059140695182984
-cio 0.22761866596706162
-ta 0.22006533904585698
-buon 0.21462981077679968
-term: String = prim
+Data: difegn 0.3404617592542335 (disegna=design)  
+cornic 0.2565357441330426 (cornice= frame)    
+coron 0.24841882662289902 (corona= crown)    
+color 0.23772903876701154 (colore=color)   
+veron 0.23629212711185033 (Verona)   
+legnam 0.23518246259142744 (legname=timber)    
+ci 0.23059140695182984   
+cio 0.22761866596706162   
+ta 0.22006533904585698   
+buon 0.21462981077679968   
+term: String = prim   
 
 
 
