@@ -37,7 +37,7 @@ With my filtered text, I was able to run it through my script that utilizes an I
 
 How I went about choosing the words I analyzed was a simple process of using my script zipf.sc, which allowed me to note which words were used the most in the text. From there, I looked for the non definite articles (i.e. il, la, gli, lo, etc.) and used them for analysis.   
 
-I first chose the term "colonn" to analysis:  
+I first chose the term "colonn" to analyze:  
 lat 0.3225810166891033  
 poetic 0.24967521903598472  
 ftucc 0.24227570030207915  (stucco)  
