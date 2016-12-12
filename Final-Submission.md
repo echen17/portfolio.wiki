@@ -93,6 +93,6 @@ The word primo means first. The results were not surprising as the last word, as
 I can conclude that from the data that I managed to retrieve from using the spark notebook that the first book in Palladio's _Four Books of Architecture_ was more of an introduction of architecture itself. He seems to utilize basic architectural terminology that most could understand, which leads me to think that his intended audience may have included non architects, such as patrons of architecture, who had the will and the means to commission buildings.  
 
 #Next Steps   
-The next steps one could take in order to answering the question of who did Palladio write his _Four Books of Architecture_ for would include more embedded word vector analysis on Book 1, as well as on the other three books. I also suggest to take careful consideration of what each word means. For example, even though _lumaca_ means snail, Palladio was not referring to an actual snail. He was actually referring to an expression _à lumaca_ that Italians use to describe a winding and spiral staircase.   
+The next steps one could take in order to answering the question of who did Palladio write his _Four Books of Architecture_ for would include more embedded word vector analysis on Book 1, as well as on the other three books. I also suggest to take careful consideration of what each word means. For example, even though _lumaca_ means snail, Palladio was not referring to an actual snail. He was actually referring to an Italian expression that is used to describe a winding and spiral staircase.   
 
 
