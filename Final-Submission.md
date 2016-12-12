@@ -1,5 +1,5 @@
 # Who did Palladio write his _Four Books of Architecture_ for? 
-## Who was the intended audience? 
+## Who was his intended audience? 
 
 For this project, I used Palladio's _Four Books of Architecture_ in Italian. I got my text from archive.org. https://archive.org/stream/iquattrolibridel01pall/iquattrolibridel01pall_djvu.txt
 
@@ -40,40 +40,40 @@ lat 0.3225810166891033
 poetic 0.24967521903598472  
 ftucc 0.24227570030207915  (stucco)  
 hau 0.21571754893349485  
-ornat 0.21012388006137686 (ornato=adorned)  
-copert 0.2072043583962252 (coperti=covered)  
+ornat 0.21012388006137686 (_ornato_=adorned)  
+copert 0.2072043583962252 (_coperti_=covered)  
 fod 0.2064249724221028  
 cortile 0.2053062949045157  
 honor 0.20344668125277565  
 hor 0.19837092887219457  
-term: String = colonn (colonne=columns)  
+term: String = colonn (_colonne_=columns)  
 
 One of the main reasons why I chose this term was that I wanted to get a better understanding of what the embedded word vector was going to tell me. So with "colonn", it wasn't surprising I got words such as "ftucc", which most likely should read "stucc" as the OCR probably thought the "s" was "f" and since this problem was consistent, there wasn't really any problem of the mistake in character recognition for the purpose of this project. These results were not surprising because it is logical for columns to be associated with words such as stucco, portico, and adornment.  
 
 For my next word, I chose "farann":  
 
-lumac 0.29110137191383156 (lumaca=snail, which for Italians, a lumaca refers to a winding, spiral staircase, an appearance like a snail's shell)  
-pot 0.279351565593644	(potere=to be able, can, be allowed, but in the text, uses potuto=could)  
-dur 0.2751901080477013	(duro/a= hard, tough)  
+lumac 0.29110137191383156 (_lumaca_=snail, which for Italians, a lumaca refers to a winding, spiral staircase, an appearance like a snail's shell)  
+pot 0.279351565593644	(_potere_=to be able, can, be allowed, but in the text, uses _potuto_=could)  
+dur 0.2751901080477013	(_duro/a_= hard, tough)  
 rof 0.2468513346457328	   
 gli 0.24498663059273804     
 tal 0.2381310295489874    
-fit 0.22894442409151938 (sito=site)  
-intorn 0.22571745858292053 (intorno=around)  
-tir 0.22121326981705397 (tirare=to pull)  
+fit 0.22894442409151938 (_sito_=site)  
+intorn 0.22571745858292053 (_intorno_=around)  
+tir 0.22121326981705397 (_tirare_=to pull)  
 principal 0.21856090267749495   
-term: String = farann (faranno=will)    
+term: String = farina (_faranno_=will)    
 
 The stemmed word "farann" means will. The results were a bit surprising. I could make assumptions about how will could be related to a staircase, in which it takes will to climb a staircase, but there seems to be missing context between the two words. But I could understand how will and tough relate, in which will tends to correlate with how strong one is. 
 
 The next word I chose was prim: 
 
-difegn 0.3404617592542335 (disegna=design)  
-cornic 0.2565357441330426 (cornice= frame)    
-coron 0.24841882662289902 (corona= crown)    
-color 0.23772903876701154 (colore=color)   
+difegn 0.3404617592542335 (_disegna_=design)  
+cornic 0.2565357441330426 (_cornice_= frame)    
+coron 0.24841882662289902 (_corona_= crown)    
+color 0.23772903876701154 (_colore_=color)   
 veron 0.23629212711185033 (Verona)   
-legnam 0.23518246259142744 (legname=timber)    
+legnam 0.23518246259142744 (_legname_=timber)    
 ci 0.23059140695182984   
 cio 0.22761866596706162   
 ta 0.22006533904585698   
@@ -82,13 +82,12 @@ term: String = prim
 
 The word primo means first. The results were not surprising as the last word, as it seems to describe what the first things one has to consider in terms of architecture.   
 
-##Conclusions 
+#Conclusions 
 
-I can conclude that from the data that I managed to retrieve from using the spark notebook that the first book in Palladio's _Four Books of Architecture_ was more of an introduction of architecture itself. He seems to utilize basic architectural terminology that most could understand, which leads me to think that his intended audience may have included non architects, such as patrons of architecture who could afford to commission a building.  
+I can conclude that from the data that I managed to retrieve from using the spark notebook that the first book in Palladio's _Four Books of Architecture_ was more of an introduction of architecture itself. He seems to utilize basic architectural terminology that most could understand, which leads me to think that his intended audience may have included non architects, such as patrons of architecture who could afford to commission a building.   
 
-##Next Steps
-
-
+#Next Steps
+The next steps one could take in order to answering the question of who did Palladio write his _Four Books of Architecture_ for would include more embedded word vector analysis on Book 1, as well as on the other three books. I also suggest to take careful consideration of what each word means. For example, even though _lumaca_ means snail, Palladio was not referring to an actual snail. He was actually referring to an expression that Italians use to describe a winding and spiral staircase. 
 
 
 
