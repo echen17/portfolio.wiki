@@ -66,7 +66,7 @@ tir 0.22121326981705397 (_tirare_=to pull)
 principal 0.21856090267749495   
 term: String = farina (_faranno_=will)    
 
-The stemmed word "farann" means will. The results were a bit surprising. I could make assumptions about how will could be related to a staircase, in which it takes will to climb a staircase, but there seems to be missing context between the two words. But I could understand how will and tough relate, in which will tends to correlate with how strong one is.  
+The stemmed word "farann" means will. The results were a bit surprising. I could make assumptions about how will could be related to a staircase, in which it takes will to climb a staircase, but there seems to be missing context between the two words. The relationship between the two words could be connected through a metaphor, but the data that is given does not provide helpful information to help answer my question. I could understand how will and could relate, in which if there is a will, there is a way. This observation may be helpful towards answering the question in which Palladio may be referring to his intended audience's will. If his intended audience were patrons, the correlation of will and could may describe the ability of a patron to commission a building if they were willing to.  
 
 The next word I chose was prim:  
 
@@ -82,15 +82,14 @@ ta 0.22006533904585698
 buon 0.21462981077679968    
 term: String = prim   
 
-The word primo means first. The results were not surprising as the last word, as it seems to describe what the first things one has to consider in terms of architecture.   
+The word primo means first. The results were not surprising as the last word, as it seems to describe what the first things one has to consider in terms of architecture, such as the design, the frame, as well as color. This may prove to be helpful in answering the question, as these results are distinctly basic architectural terms. From these correlations, it seems that Palladio intended to address very basic concepts of architecture, concepts that all architects should already know. This makes me believe that his intended audience were people who did not have careers in architecture. 
 
 #Conclusions  
 
-I can conclude that from the data that I managed to retrieve from using the spark notebook that the first book in Palladio's _Four Books of Architecture_ was more of an introduction of architecture itself. He seems to utilize basic architectural terminology that most could understand, which leads me to think that his intended audience may have included non architects, such as patrons of architecture who could afford to commission a building.   
+I can conclude that from the data that I managed to retrieve from using the spark notebook that the first book in Palladio's _Four Books of Architecture_ was more of an introduction of architecture itself. He seems to utilize basic architectural terminology that most could understand, which leads me to think that his intended audience may have included non architects, such as patrons of architecture, who had the will and the means to commission buildings.  
 
 #Next Steps   
 The next steps one could take in order to answering the question of who did Palladio write his _Four Books of Architecture_ for would include more embedded word vector analysis on Book 1, as well as on the other three books. I also suggest to take careful consideration of what each word means. For example, even though _lumaca_ means snail, Palladio was not referring to an actual snail. He was actually referring to an expression that Italians use to describe a winding and spiral staircase.   
-
 
 
 
