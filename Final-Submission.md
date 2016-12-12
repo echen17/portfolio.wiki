@@ -46,25 +46,27 @@ honor 0.20344668125277565
 hor 0.19837092887219457  
 term: String = colonn (colonne=columns)  
 
-One of the main reasons why I chose this term was that I wanted to get a better understanding of what the embedded word vector was going to tell me. So with "colonn", it wasn't surprising I got words such as "ftucc", which most likely should read "stucc" as the OCR probably thought the "s" was "f" and since this problem was consistent, there wasn't really any problem of the mistake in character recognition for the purpose of this project. These results were not surprising because it is logical for columns to be associated with words such as stucco, portico, and adornment. 
+One of the main reasons why I chose this term was that I wanted to get a better understanding of what the embedded word vector was going to tell me. So with "colonn", it wasn't surprising I got words such as "ftucc", which most likely should read "stucc" as the OCR probably thought the "s" was "f" and since this problem was consistent, there wasn't really any problem of the mistake in character recognition for the purpose of this project. These results were not surprising because it is logical for columns to be associated with words such as stucco, portico, and adornment.  
 
-For my next word, I chose 
+For my next word, I chose "farann":  
 
-lumac 0.29110137191383156 (lumaca=snail)  
-pot 0.279351565593644	(past particle of potere=to be able, can, be allowed)  
+lumac 0.29110137191383156 (lumaca=snail, which for Italians, a lumaca refers to a winding, spiral staircase, an appearance like a snail's shell)  
+pot 0.279351565593644	(potere=to be able, can, be allowed, but in the text, uses potuto=could)  
 dur 0.2751901080477013	(duro/a= hard, tough)  
 rof 0.2468513346457328	   
 gli 0.24498663059273804     
 tal 0.2381310295489874    
-fit 0.22894442409151938    
-intorn 0.22571745858292053    
-tir 0.22121326981705397   
+fit 0.22894442409151938 (sito=site)  
+intorn 0.22571745858292053 (intorno=around)  
+tir 0.22121326981705397 (tirare=to pull)  
 principal 0.21856090267749495   
 term: String = farann (faranno=will)    
 
+The stemmed word "farann" means will. The results were a bit surprising. I could make assumptions about how will could be related to a staircase, in which it takes will to climb a staircase, but there seems to be missing context. I could understand how will and tough relate, in which will takes courage and that can be a difficult thing to do.  
 
+The next word I chose was prim: 
 
-Data: difegn 0.3404617592542335 (disegna=design)  
+difegn 0.3404617592542335 (disegna=design)  
 cornic 0.2565357441330426 (cornice= frame)    
 coron 0.24841882662289902 (corona= crown)    
 color 0.23772903876701154 (colore=color)   
@@ -75,6 +77,12 @@ cio 0.22761866596706162
 ta 0.22006533904585698   
 buon 0.21462981077679968   
 term: String = prim   
+
+The word primo means first. The results were not surprising as the last word, as it seems to describe what the first things one has to consider in terms of architecture.   
+
+#Conclusions 
+
+I can conclude that from the data that I managed to retrieve from using the spark notebook that the first book in Palladio's _Four Books of Architecture_ was more of an introduction of architecture itself. He seems to utilize basic architectural terminology that most could understand, which leads me to think that his intended audience may have included non architects, such as patrons of architecture who could afford to commission a building. 
 
 
 
