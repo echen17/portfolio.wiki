@@ -33,7 +33,7 @@ The filtered text can be found in my github repository: book1.1.txt, book2.1.txt
 I decided that an embedded word vector analysis would be the best way to go about trying to gather data to answer the question that I wanted to answer since embedded word vectors would express mathematically in terms of what words were semantically related to each other. But this to be done, I would need my text to be stemmed.    
 
 ###Preparing the text for embedded word vector analysis   
-With my filtered text, I was able to run it through my script that utilizes an Italian snowball stemmer that stems the text into a list of stemmed words. This script is called stemmer1.sc in my github repository. Because this script was written for an earlier portfolio review, I also needed to make a string from the list of stemmed words, so I also created a script using the mkString command in order to begin an embedded word vector analysis. This was because the words needed to be connected for the analysis to tell me which words were semantically related. The script that I used to do so is called mkString.sc in my repository.       
+With my filtered text, I was able to run it through my script that utilizes an Italian snowball stemmer that stems the text into a list of stemmed words. This script is called stemmer1.sc in my github repository. Because this script was written for an earlier portfolio review, I needed to connect the list of stemmed words into a string of text, so I also created a script using the mkString command. This was because the words needed to be connected for the analysis to tell me which words were semantically related. The script that I used to do so is called mkString.sc in my repository.       
 
 ###Embedded word vector analysis data   
 
@@ -94,5 +94,4 @@ I can conclude that from the data that I managed to retrieve from using the spar
 
 #Next Steps   
 The next steps one could take in order to answering the question of who did Palladio write his _Four Books of Architecture_ for would include more embedded word vector analysis on Book 1, as well as on the other three books. I also suggest to take careful consideration of what each word means. For example, even though _lumaca_ means snail, Palladio was not referring to an actual snail. He was actually referring to an Italian expression that is used to describe a winding and spiral staircase.   
-
 
